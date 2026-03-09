@@ -1,0 +1,121 @@
+[
+  {
+    "emoji": "⛰️",
+    "title": "Go Wandr",
+    "year": 2024,
+    "description": "Discover hikes you'll love. Right outside your front door. Or up in the mountains.",
+    "categories": ["featured", "interactive"]
+  },
+  {
+    "emoji": "🚀",
+    "title": "Free Public APIs",
+    "year": 2024,
+    "description": "A collection of Free Public APIs for Students and Developers. Tested every single day.",
+    "categories": ["featured", "static"]
+  },
+  {
+    "emoji": "🐼",
+    "title": "Bestival",
+    "year": 2024,
+    "description": "Website for three days of theatre festival in Bern, Switzerland",
+    "categories": ["featured", "static"]
+  },
+  {
+    "emoji": "👑",
+    "title": "GPT Royal",
+    "year": 2023,
+    "description": "A better Client for ChatGPT which uses your own API Key",
+    "categories": ["featured", "AI", "interactive"]
+  },
+  {
+    "emoji": "🔮",
+    "title": "dreamrealms.ai",
+    "year": 2023,
+    "description": "Bring your Dungeons and Dragons character to life with DreamRealms - my AI fantasy character generator",
+    "categories": ["featured", "AI", "game"]
+  },
+  {
+    "emoji": "🖼️",
+    "title": "hassbilder-verletzen.ch",
+    "year": 2023,
+    "description": "The research project \"hassbilder-verletzen\" collects and analyses potentially offensive and hurtful images on social media for the University of Applied Sciences of the Grisons (FHGR).",
+    "categories": ["featured", "AI", "static"]
+  },
+  {
+    "emoji": "⚡",
+    "title": "1kwh.ch",
+    "year": 2022,
+    "description": "Check out how much power Switzerland imports and exports in real-time on 1kwh.ch",
+    "categories": ["featured", "interactive"]
+  },
+  {
+    "emoji": "💎",
+    "title": "CryptoTax",
+    "year": 2022,
+    "description": "This tiny tool displays prices of cryptocurrencies on december 31 of the previous year. Useful for the upcoming tax season.",
+    "categories": ["featured", "interactive"]
+  },
+  {
+    "emoji": "🎨",
+    "title": "SBB News Image Compressor",
+    "year": 2021,
+    "description": "This tool compresses images for optimal display on SBB News. It helps finding a suitable image section in the needed 10:3 format and compresses it.",
+    "categories": ["interactive"]
+  },
+  {
+    "emoji": "🎭",
+    "title": "edith-theater.ch",
+    "year": 2021,
+    "description": "Theater has the power to change the world. And that's exactly what Ed!th tries to achieve.",
+    "categories": ["static"]
+  },
+  {
+    "emoji": "🚂",
+    "title": "Public Transport Clock",
+    "year": 2020,
+    "description": "This clock shows you the next departures of any public transport station / connection in Switzerland – a creative design for the Swiss Public Transport timetable.",
+    "categories": ["featured", "interactive"]
+  },
+  {
+    "emoji": "🎸",
+    "title": "undicht.be",
+    "year": 2019,
+    "description": "Described as \"Faber, but Faber isn't here and everyone looks shit\", Uñdicht churns out some solid dialect rock with occasional bluesy-funky flavors and a generous serving of haphazardly thrown together lyrics.",
+    "categories": ["static"]
+  },
+  {
+    "emoji": "✏️",
+    "title": "calcool.ch",
+    "year": 2019,
+    "description": "Calcool helps elementary school students doing written calculations online with ease. With colored accents, Calcool supports students in their mathematical problem-solving process without giving away the actual solution.",
+    "categories": ["featured", "interactive"]
+  },
+  {
+    "emoji": "👩‍⚕️",
+    "title": "ärztezentrum.ch",
+    "year": 2019,
+    "description": "The Fellergut Medical Center is a group practice consisting of five general practitioner offices, a pediatric office, an ophthalmology office, a psychotherapy office, a physiotherapy office, and a gastroenterology office.",
+    "categories": ["static"]
+  },
+  {
+    "emoji": "🏴‍☠️",
+    "title": "Duel of Blackwater Bay",
+    "year": 2019,
+    "description": "Man overboard! Challenge a friend to a game of this pirate-themed arena fighter!",
+    "categories": ["game", "interactive"]
+  },
+  {
+    "emoji": "💌",
+    "title": "schicksmr.ch",
+    "year": 2019,
+    "description": "Stop sending E-Mails to your classmates in the same room. Instead, upload some text, code or tiny files on an easy-to-type-URL for your colleagues to fetch.",
+    "categories": ["interactive"]
+  },
+  {
+    "emoji": "🍂",
+    "title": "Stone Age",
+    "year": 2016,
+    "description": "My very first video-project during my Bachelor's degree – with a profound meaning!",
+    "categories": ["static"]
+  }
+]
